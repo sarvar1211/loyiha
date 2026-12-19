@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sog‘lom turmush tarzi</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;
+    font-family:Calibri,Arial,sans-serif;color:#fff;
+    background:radial-gradient(circle at 20% 20%,#1B9A55 0,transparent 45%),
+               radial-gradient(circle at 85% 80%,#A8D98A55 0,transparent 40%),
+               linear-gradient(135deg,#124B35,#0B2F21)}
+  .card{width:min(560px,100%);text-align:center;padding:48px 32px;border-radius:32px;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.25);
+    backdrop-filter:blur(14px);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 80px rgba(168,217,138,.18);
+    animation:in .9s ease both}
+  .leaf{font-size:56px;animation:float 3s ease-in-out infinite}
+  h1{margin:12px 0 6px;font-size:clamp(28px,6vw,46px);letter-spacing:1px;
+    text-shadow:0 0 24px rgba(168,217,138,.6)}
+  p{margin:0 0 32px;color:#A8D98A;font-size:18px}
+  a{position:relative;overflow:hidden;display:inline-block;padding:16px 44px;border-radius:50px;
+    color:#fff;text-decoration:none;font-weight:bold;font-size:22px;
+    background:linear-gradient(135deg,#1B9A55,#16834A);
+    box-shadow:0 8px 24px rgba(22,131,74,.6),0 0 30px rgba(168,217,138,.35);
+    transition:transform .2s,box-shadow .2s}
+  a:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 34px rgba(22,131,74,.8),0 0 44px rgba(168,217,138,.6)}
+  a::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.55),transparent);
+    animation:shine 2.8s infinite}
+  @keyframes shine{to{left:160%}}
+  @keyframes float{50%{transform:translateY(-10px) rotate(8deg)}}
+  @keyframes in{from{opacity:0;transform:translateY(24px)}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="leaf">🌿</div>
+    <h1>SOG‘LOM TURMUSH TARZI</h1>
+    <p>7-sinf o‘quvchilari uchun taqdimot</p>
+    <a href="Soglom_Turmush_Tarzi.pptx" download>⬇ Yuklab olish</a>
+  </div>
+</body>
+</html>
